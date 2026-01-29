@@ -1,0 +1,204 @@
+.products-slider-container {
+    width: 100%;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+.products-slider-item {
+    padding: 0 10px;
+    text-align: center;
+    outline: none;
+    position: relative;
+}
+
+.product-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    
+    margin-bottom: 1rem;
+}
+
+.products-slider-item img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.products-slider-item:hover img {
+    transform: scale(1.05);
+}
+
+.discount-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: var(--danger-color);
+    color: var(--white);
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    font-family: 'Barlow Condensed', 'Montserrat Alternates', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    z-index: 10;
+    animation: pulse 2s infinite;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.9;
+    }
+}
+
+.products-slider-item h3 {
+    font-family: 'Barlow Condensed', 'Montserrat Alternates', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--black);
+    margin: 0.75rem 0 0.25rem 0;
+    text-transform: none;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+}
+
+.products-slider-item p {
+    display: none;
+}
+
+.product-price {
+    margin-top: 0.5rem;
+}
+
+.product-price .price {
+    font-family: 'Barlow Condensed', 'Montserrat Alternates', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--black);
+    display: inline-block;
+}
+
+/* Slick carousel custom styles */
+.products-slider-container .slick-dots {
+    bottom: -20px;
+}
+
+.products-slider-container .slick-dots li button:before {
+    color: var(--dark-color);
+    font-size: 12px;
+}
+
+.products-slider-container .slick-dots li.slick-active button:before {
+    color: var(--primary-color);
+}
+
+.products-slider-container .slick-prev,
+.products-slider-container .slick-next {
+    z-index: 1;
+    width: 40px;
+    height: 40px;
+}
+
+.products-slider-container .slick-prev {
+    left: -10px;
+}
+
+.products-slider-container .slick-next {
+    right: -10px;
+}
+
+.products-slider-container .slick-prev:before,
+.products-slider-container .slick-next:before {
+    font-size: 40px;
+    color: var(--dark-color);
+}
+
+.products-slider-container .slick-prev:hover:before,
+.products-slider-container .slick-next:hover:before {
+    color: var(--primary-color);
+}
+
+@media (max-width: 1024px) {
+    .products-slider-container .slick-prev {
+        left: -30px;
+    }
+    
+    .products-slider-container .slick-next {
+        right: -30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .products-slider-item h3 {
+        font-size: 0.85rem;
+    }
+    
+    .product-price .price {
+        font-size: 0.9rem;
+    }
+    
+    .discount-badge {
+        font-size: 0.75rem;
+        padding: 0.4rem 0.6rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .products-slider-container {
+        padding: 0 10px;
+    }
+    
+    .products-slider-container .slick-prev,
+    .products-slider-container .slick-next {
+        display: none !important;
+    }
+    
+    .products-slider-item {
+        padding: 0 5px;
+    }
+    
+    .products-slider-item h3 {
+        font-size: 0.8rem;
+        margin: 0.5rem 0 0.2rem 0;
+    }
+    
+    .product-price .price {
+        font-size: 0.85rem;
+    }
+    
+    .discount-badge {
+        font-size: 0.7rem;
+        padding: 0.35rem 0.5rem;
+        top: 5px;
+        left: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .products-slider-container {
+        padding: 0 5px;
+    }
+    
+    .products-slider-item {
+        padding: 0 3px;
+    }
+    
+    .products-slider-item h3 {
+        font-size: 0.75rem;
+    }
+    
+    .product-price .price {
+        font-size: 0.8rem;
+    }
+    
+    .discount-badge {
+        font-size: 0.65rem;
+        padding: 0.3rem 0.4rem;
+    }
+}
